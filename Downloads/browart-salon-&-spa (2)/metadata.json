@@ -1,7 +1,0 @@
-{
-  "name": "BrowArt Salon & Spa",
-  "description": "A premium, professional salon and spa website for BrowArt, featuring threading, waxing, lashes, facials, and bridal services in Hanover Park, Illinois.",
-  "requestFramePermissions": [
-    "geolocation"
-  ]
-}
