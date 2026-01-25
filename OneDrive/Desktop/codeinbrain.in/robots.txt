@@ -3,7 +3,7 @@
 
 User-agent: *
 Allow: /
-Disallow: /assets/images/temp/
+Disallow: /images/temp/
 Disallow: /admin/
 Disallow: /*.pdf$
 Disallow: /*?*sort=

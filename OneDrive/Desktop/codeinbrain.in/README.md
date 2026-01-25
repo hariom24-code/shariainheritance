@@ -137,14 +137,14 @@ Edit `:root` variables in `assets/css/style.css`:
 - Update team information in about.html
 
 #### Add Images
-1. Place images in `assets/images/` folder
+1. Place images in `images/` folder
 2. Replace emoji placeholders with actual image tags:
    ```html
    <!-- From: -->
    <div style="font-size: 5rem;">🌐</div>
    
    <!-- To: -->
-   <img src="assets/images/web-development.png" alt="Web Development">
+   <img src="images/web-development.png" alt="Web Development">
    ```
 
 ## 📊 Forms & Lead Capture
@@ -273,7 +273,7 @@ Already integrated for:
 
 ### Images not showing
 - Verify image paths are correct
-- Use relative paths (assets/images/...)
+- Use relative paths (images/...)
 - Check file names and extensions
 
 ## 📝 Customization Checklist
